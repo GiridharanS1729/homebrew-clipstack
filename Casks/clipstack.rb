@@ -1,7 +1,7 @@
 cask "clipstack" do
   version "2.1.0"
 
-  sha256 "db0236ed7b8113cb7173c6a144bd7d36dabb9e86a958d8e33c26ed118ae84580"
+  sha256 "78a28a054e163da87252c438377aa97ac6694dc5ccf347b7d860451f8afcfdae"
 
   url "https://github.com/GiridharanS1729/homebrew-clipstack/releases/download/V2.1.0/ClipStack.dmg"
 
